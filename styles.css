@@ -1,0 +1,212 @@
+body{ 
+color:#f0f0f0;
+background-color:  #0d0d0d ;
+font-family:'Calligraffitti', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0; /* fond clair autour du téléphone */
+
+}
+#telephone {
+    width: 350px;           /* largeur d'un iPhone */
+    height: 650px;          /* hauteur */
+    border-radius: 50px;    /* coins arrondis = forme téléphone */
+    border: 8px solid #333; /* contour du téléphone */
+    overflow: hidden;       /* cache ce qui dépasse l'écran */
+    margin: 2rem auto;      /* centré */
+    position: relative;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6); /* ombre portée */
+}
+#ecranAccueil {
+    background-color: #1a1a2e;  /* fond sombre bleuté */
+    height: 100%;
+    padding: 2rem;
+}
+#iconeApp {
+    width: 70px;
+    height: 70px;
+    background-color: #00e5ff;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-size: 0.6rem;
+    cursor: pointer;
+    text-align: center;
+}
+    .icone {
+    width: 70px;
+    height: 70px;
+    background-color: #67d4f3;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.6rem;
+    color: #0c0c0c;
+    cursor: pointer;
+    text-align: center;
+}
+#grille {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.2rem;
+    margin-top: 3rem;
+}
+ #ecranAccueil p{
+    font-size:  3rem;
+    margin:3rem ;
+    text-align: center;
+}
+#ecranQuiz {
+    background-color: #1a1a1a;  /* fond sombre */
+    height: 100%;
+    overflow-y: auto;
+    padding: 1.5rem;
+}
+#quiz{
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+    
+}
+h1{
+    font-size: 2.5rem;
+    color: #00e5ff;
+text-align: center;
+}
+#reponses button{
+    display:block;
+    width: 100%;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    cursor:pointer;
+    font-size: 1rem;
+    transition: all 0.2s ;
+    
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    border: none;
+    border-bottom-style:solid ;
+    border-bottom-color: #00e5ff;
+    
+}
+#reponses button:hover{
+    background-color: #00e5ff;
+    color: #1a1a1a;
+}
+#question{
+    font-size: rem;
+    margin-bottom: 2rem;
+}
+#resultat{
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    text-align: center;
+    background-color:#1a1a1a ;
+    color: #f0f0f0;
+
+}
+#suivant{
+    background-color: #00e5ff;
+    color: #1a1a1a;
+    border: none;
+    margin-top: 1rem;
+    padding: 1.5em;
+    width: 50%;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 5px;
+
+}
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    gap: 0.5rem;
+}
+.logo-icon {
+    font-size: 1.5rem;
+    background-color: #0c0c0c;
+    color: #00e5ff;
+}
+.logo-texte {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #f0f0f0;
+    letter-spacing: 0.05em;
+}
+#iconeApp {
+    overflow: hidden;  /* cache ce qui dépasse */
+    flex-direction: column;  /* ✓ au dessus du texte */
+}
+#iconeApp .logo-texte {
+    font-size: 0.8rem;
+}
+#iconeApp .logo-icon {
+    font-size: 0.8rem;
+}
+#iconeApp .logo {
+    flex-direction: column;
+    gap: 0.1rem;
+    margin-bottom: 0;
+}
+#encoche {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 30px;
+    background: #333;
+    border-radius: 20px;
+    z-index: 10;
+}
+#boutonVolume {
+    position: absolute;
+    left: -1px;
+    top: 30%;
+    width: 4px;
+    height: 60px;
+    background:#f0f0f0;
+    border-radius: 2px;
+}
+#boutonPower {
+    position: absolute;
+    right: -1px;
+    top: 30%;
+    width: 4px;
+    height: 60px;
+    background: #f0f0f0;
+    border-radius: 2px;
+}
+#barrebas {
+    position: absolute;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 5px;
+    background: #333;
+    border-radius: 10px;
+}
+#barreProgression {
+    width: 100%;
+    height: 12px;
+    background-color: #333;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    margin-top: 0.5rem;
+}
+#progression {
+    height: 100%;
+    background-color: #00e5ff;
+    border-radius: 10px;
+    width: 0%;
+    transition: width 0.5s ease;
+}
